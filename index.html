@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find & Lost Pets - Reunite Lost Pets with Their Families</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-paw"></i>
+                    <span>Find & Lost Pets</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#lost-pets" class="nav-link">Lost Pets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#found-pets" class="nav-link">Found Pets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="add-lost-pet.html" class="nav-link">Add Lost Pet</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="add-found-pet.html" class="nav-link">Add Found Pet</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero / Banner Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Find Your Furry Friend</h1>
+                <p class="hero-subtitle">Help Reunite Lost Pets with Their Families</p>
+                <div class="hero-buttons">
+                    <a href="add-lost-pet.html" class="btn btn-primary">
+                        <i class="fas fa-search"></i>
+                        Report Lost Pet
+                    </a>
+                    <a href="add-found-pet.html" class="btn btn-secondary">
+                        <i class="fas fa-heart"></i>
+                        Report Found Pet
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                    alt="Happy pets" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Lost Pets Section -->
+    <section id="lost-pets" class="pets-section">
+        <div class="container">
+            <h2 class="section-title">Recently Reported Lost Pets</h2>
+            <div class="pets-grid" id="lost-pets-grid">
+                <!-- Lost pets will be dynamically loaded here -->
+            </div>
+            <div class="section-actions">
+                <a href="add-lost-pet.html" class="btn btn-outline">Report More Lost Pets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Found Pets Section -->
+    <section id="found-pets" class="pets-section bg-light">
+        <div class="container">
+            <h2 class="section-title">Recently Found Pets</h2>
+            <div class="pets-grid" id="found-pets-grid">
+                <!-- Found pets will be dynamically loaded here -->
+            </div>
+            <div class="section-actions">
+                <a href="add-found-pet.html" class="btn btn-outline">Report More Found Pets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Success Stories</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Thanks to this platform, I found my beloved Golden Retriever Max after 3 days. The community
+                            support was incredible!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Sarah Johnson">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Pet Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I found a lost cat in my neighborhood and within hours, the owner contacted me through this
+                            site. Amazing!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Mike Chen">
+                        <div class="author-info">
+                            <h4>Mike Chen</h4>
+                            <span>Good Samaritan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"This platform helped me reunite with my cat Luna after she went missing for a week. Forever
+                            grateful!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Emily Davis">
+                        <div class="author-info">
+                            <h4>Emily Davis</h4>
+                            <span>Pet Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Our Mission</h2>
+                    <p>We believe that every pet deserves to be reunited with their family. Our platform connects pet
+                        owners with good samaritans who have found lost pets, creating a community dedicated to bringing
+                        families back together. With user-friendly tools and a supportive community, we make the process
+                        of finding lost pets as efficient and stress-free as possible.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Pets Reunited</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Active Users</p>
+                        </div>
+                        <div class="stat">
+                            <h3>95%</h3>
+                            <p>Success Rate</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Happy family with pets">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Find & Lost Pets</span>
+                    </div>
+                    <p>Connecting lost pets with their families through community support and technology.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="add-lost-pet.html">Report Lost Pet</a></li>
+                        <li><a href="add-found-pet.html">Report Found Pet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@findandlostpets.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Pet Street, Animal City</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Find & Lost Pets. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

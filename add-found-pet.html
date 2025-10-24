@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Found Pet - Find & Lost Pets</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-paw"></i>
+                    <span>Find & Lost Pets</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#lost-pets" class="nav-link">Lost Pets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#found-pets" class="nav-link">Found Pets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="add-lost-pet.html" class="nav-link">Add Lost Pet</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="add-found-pet.html" class="nav-link active">Add Found Pet</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Form Container -->
+    <div class="form-container">
+        <h1 class="form-title">Report Found Pet</h1>
+
+        <div class="success-message" id="success-message">
+            <i class="fas fa-check-circle"></i>
+            Found pet reported successfully! Redirecting to homepage...
+        </div>
+
+        <div class="form-card">
+            <form id="found-pet-form">
+                <!-- Pet Type -->
+                <div class="form-group">
+                    <label for="pet-type">Pet Type *</label>
+                    <select id="pet-type" name="petType" required>
+                        <option value="">Select Pet Type</option>
+                        <option value="Dog">Dog</option>
+                        <option value="Cat">Cat</option>
+                        <option value="Bird">Bird</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Breed (conditional) -->
+                <div class="form-group conditional-field" id="breed-group">
+                    <label for="breed">Breed *</label>
+                    <select id="breed" name="breed">
+                        <option value="">Select Breed</option>
+                    </select>
+                </div>
+
+                <!-- Color -->
+                <div class="form-group">
+                    <label for="color">Color *</label>
+                    <select id="color" name="color" required>
+                        <option value="">Select Color</option>
+                        <option value="Black">Black</option>
+                        <option value="White">White</option>
+                        <option value="Brown">Brown</option>
+                        <option value="Golden">Golden</option>
+                        <option value="Gray">Gray</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Custom Color (conditional) -->
+                <div class="form-group conditional-field" id="custom-color-group">
+                    <label for="custom-color">Custom Color *</label>
+                    <input type="text" id="custom-color" name="customColor" placeholder="Enter custom color">
+                </div>
+
+                <!-- Form Row for Date and Location -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date-found">Date Found *</label>
+                        <input type="date" id="date-found" name="dateFound" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="found-location">Found Location *</label>
+                        <input type="text" id="found-location" name="foundLocation" placeholder="City, State" required>
+                    </div>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="form-group">
+                    <label for="contact-number">Contact Number *</label>
+                    <input type="tel" id="contact-number" name="contactNumber" placeholder="10-digit phone number"
+                        required>
+                    <div class="error-message" id="contact-error">Please enter a valid 10-digit phone number</div>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <textarea id="description" name="description"
+                        placeholder="Describe the pet, condition, where you found it, etc." required></textarea>
+                </div>
+
+                <!-- Image Upload -->
+                <div class="form-group">
+                    <label>Pet Image *</label>
+                    <div class="file-upload">
+                        <input type="file" id="pet-image" name="petImage" accept="image/*" required>
+                        <label for="pet-image" class="file-upload-label">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span id="file-label">Choose Image or Drag & Drop</span>
+                        </label>
+                    </div>
+                    <div class="error-message" id="image-error">Please select an image</div>
+                </div>
+
+                <!-- Form Actions -->
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i>
+                        Report Found Pet
+                    </button>
+                    <a href="index.html" class="btn-cancel">
+                        <i class="fas fa-times"></i>
+                        Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
